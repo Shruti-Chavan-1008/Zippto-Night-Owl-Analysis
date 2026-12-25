@@ -1,0 +1,16 @@
+# Python 3.11 recommended. Ranges are used so pip can resolve wheels on Windows.
+pandas>=2.2,<4
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+scipy>=1.11
+statsmodels>=0.14
+duckdb>=1.0
+jupyter>=1.0
+ipykernel>=6.29
+nbformat>=5.9
+nbconvert>=7.16
+nbclient>=0.10
+reportlab>=4.0
+pypdf>=4.0
+pytest>=8.0
