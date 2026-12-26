@@ -1,0 +1,25 @@
+hour,hour_band,is_night,period,hour_band_sort,rider_cost_per_order
+0,Night 00-01,1,Night,0,58.0
+1,Night 01-02,1,Night,1,58.0
+2,Night 02-03,1,Night,2,58.0
+3,Night 03-04,1,Night,3,58.0
+4,Early 04-06,0,Day,4,42.0
+5,Early 04-06,0,Day,4,42.0
+6,Morning 06-12,0,Day,5,34.0
+7,Morning 06-12,0,Day,5,34.0
+8,Morning 06-12,0,Day,5,34.0
+9,Morning 06-12,0,Day,5,34.0
+10,Morning 06-12,0,Day,5,34.0
+11,Morning 06-12,0,Day,5,34.0
+12,Afternoon 12-17,0,Day,6,34.0
+13,Afternoon 12-17,0,Day,6,34.0
+14,Afternoon 12-17,0,Day,6,34.0
+15,Afternoon 12-17,0,Day,6,34.0
+16,Afternoon 12-17,0,Day,6,34.0
+17,Evening 17-22,0,Day,7,34.0
+18,Evening 17-22,0,Day,7,34.0
+19,Evening 17-22,0,Day,7,34.0
+20,Evening 17-22,0,Day,7,34.0
+21,Evening 17-22,0,Day,7,34.0
+22,Late 22-24,0,Day,8,42.0
+23,Late 22-24,0,Day,8,42.0

@@ -1,0 +1,17 @@
+week_no,week_start,week_label,phase
+1,2026-08-03 00:00:00,W01,Before launch
+2,2026-08-10 00:00:00,W02,Before launch
+3,2026-08-17 00:00:00,W03,Before launch
+4,2026-08-24 00:00:00,W04,Before launch
+5,2026-08-31 00:00:00,W05,Before launch
+6,2026-09-07 00:00:00,W06,Before launch
+7,2026-09-14 00:00:00,W07,Before launch
+8,2026-09-21 00:00:00,W08,Before launch
+9,2026-09-28 00:00:00,W09,Since launch
+10,2026-10-05 00:00:00,W10,Since launch
+11,2026-10-12 00:00:00,W11,Since launch
+12,2026-10-19 00:00:00,W12,Since launch
+13,2026-10-26 00:00:00,W13,Since launch
+14,2026-11-02 00:00:00,W14,Since launch
+15,2026-11-09 00:00:00,W15,Since launch
+16,2026-11-16 00:00:00,W16,Since launch

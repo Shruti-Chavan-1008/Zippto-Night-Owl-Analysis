@@ -1,0 +1,26 @@
+kpi,expected_value,dax_measure
+Delivered orders (all 16 weeks),316981.0,[Delivered Orders]
+"GMV (all 16 weeks, Rs)",179631206.19999996,[GMV]
+"Refund GMV (all 16 weeks, Rs)",3374553.4499999997,[Refund GMV]
+"Net GMV (all 16 weeks, Rs)",176256652.75000003,[Net GMV]
+"AOV (all 16 weeks, Rs)",566.693922348658,[AOV]
+Delivered orders since launch,173726.0,[Orders Since Launch]
+Night order share since launch (%),16.890390615106547,[Night Order Share %]
+Night AOV since launch (Rs),475.07597246361996,[Night AOV]
+Day AOV since launch (Rs),575.3007707278558,[Day AOV]
+Night on-time % since launch,80.31216985311659,[Night On-Time %]
+Day on-time % since launch,66.58401612378188,[Day On-Time %]
+Night CM per order since launch (Rs),-21.521774515216574,[Night CM per Order]
+Day CM per order since launch (Rs),97.17427785265578,[Day CM per Order]
+Night CM total since launch (Rs),-631513.4295999999,[Night CM]
+Total CM since launch (Rs),13398800.329599999,[Contribution Margin]
+Night repeat rate (%),85.71587867975022,[Night Repeat Rate %]
+Night refund rate (%),2.718752410706824,[Night Refund Rate %]
+Day refund rate (%),1.8103980846462955,[Day Refund Rate %]
+Free-delivery night orders per assigned user,0.74670584889563,[Night Orders per Assigned User] with group=free_delivery
+Control night orders per assigned user,0.6501291742416994,[Night Orders per Assigned User] with group=control
+Night orders lift (%),14.854997818945147,[Night Orders Lift %]
+Night CM per order - Hyderabad (Rs),-52.14308919185932,[Night CM per Order] with city filter
+Night CM per order - Gurugram (Rs),-50.654695896163396,[Night CM per Order] with city filter
+Night CM per order - Mumbai (Rs),-9.40840082469631,[Night CM per Order] with city filter
+Night CM per order - Bengaluru (Rs),-1.7691879642502586,[Night CM per Order] with city filter
