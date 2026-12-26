@@ -1,0 +1,3 @@
+experiment_group,delivery_fee,night_orders
+control,25.0,13589
+free_delivery,0.0,15754

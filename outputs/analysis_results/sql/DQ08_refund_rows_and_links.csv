@@ -1,0 +1,2 @@
+refund_rows_after_dedupe,distinct_original_orders,unlinked_refunds,avg_refund_fraction,min_refund_fraction,max_refund_fraction
+10005,10005,0,0.6,0.19997818618094562,1.0

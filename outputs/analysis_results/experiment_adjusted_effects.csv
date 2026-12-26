@@ -1,0 +1,6 @@
+metric,estimate,ci_low,ci_high,p_value,unit
+Night orders per user (adjusted rate ratio),1.1489794189140754,1.1012814946410356,1.1987432019080941,1.3663706875400185e-10,rate ratio (1 = no effect)
+All orders per user (adjusted rate ratio),1.0342277778716689,1.0202714082585456,1.0483750577182864,1.2034734890458574e-06,rate ratio (1 = no effect)
+"CM per user, all orders (adjusted Rs difference)",-14.050068320712985,-19.130988745465682,-8.969147895960287,5.966211009498001e-08,Rs per assigned user
+"Variable CM per user, all orders (adjusted Rs difference)",-7.119688854513191,-12.29325667953527,-1.9461210294911115,0.006991768530105491,Rs per assigned user
+"Variable CM per user, night orders (adjusted Rs difference)",-12.478218866238352,-14.156776783793239,-10.799660948683465,4.348631962337197e-48,Rs per assigned user

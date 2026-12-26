@@ -1,0 +1,5 @@
+component,cost_sheet_expected,model_total,note,difference,reconciled
+Night store cost: stores x nights x Rs per store-night,2060800.0,2060800.0,allocated to orders + idle store-nights,0.0,True
+Rider cost: sum of cost_rider_by_hour over delivered orders,6728164.0,6728164.0,,0.0,True
+Packaging: delivered orders x Rs per order,1216082.0,1216082.0,,0.0,True
+Net revenue = 22% x (GMV - discount) + delivery fee,23403846.329599995,23403846.329599995,,0.0,True

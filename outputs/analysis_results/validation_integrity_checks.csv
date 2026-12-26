@@ -1,0 +1,19 @@
+check,passed,detail
+order_id unique in cleaned delivered orders,True,
+no test orders remain,True,
+only DELIVERED status,True,
+no negative GMV rows (refunds are separate),True,
+no refund ids ('-R') among delivered orders,True,
+every refund links to a delivered original,True,unlinked=0
+refund never exceeds original GMV,True,
+one refund per original order,True,
+cities standardised to 4 values,True,"['Bengaluru', 'Gurugram', 'Hyderabad', 'Mumbai']"
+IST timestamps span 2026-08-03 .. 2026-11-22,True,2026-08-03 06:00:31 -> 2026-11-22 23:59:33
+all 16 weeks present,True,
+"night flag == IST hour in [0,4)",True,
+no delivered NIGHT orders before launch,True,"all pre-launch 00:00-04:00 rows in the raw file are 6h-shifted refund rows, not orders"
+night orders only at night-enabled stores,True,
+delivered_minutes present on every delivered order,True,
+rows removed as duplicates == number of duplicated order_ids (exactly one surplus row per group),True,3702
+duplicate groups never conflict in content (order_id is a valid business key),True,
+net revenue identity: 22%*(gmv-disc)+fee,True,

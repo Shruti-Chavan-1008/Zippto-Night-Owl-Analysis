@@ -1,0 +1,41 @@
+{
+  "timezone_evidence": {
+    "cross_system_duplicate_pairs": 1547,
+    "legacy_minus_app_minutes_distribution": {
+      "-330": 1547
+    },
+    "share_of_pairs_exactly_minus_330_min": 1.0,
+    "conclusion": "legacy_pos clock is UTC (IST - 05:30); app clock is already IST"
+  },
+  "duplicate_diagnostics": {
+    "rows_in_duplicate_groups": 7404,
+    "duplicate_order_ids": 3702,
+    "groups_with_conflicting_content": 0,
+    "lookalike_rows_with_different_order_id_not_removed": 0,
+    "group_source_mix": {
+      "app+app": 1845,
+      "app+legacy_pos": 1547,
+      "legacy_pos+legacy_pos": 310
+    }
+  },
+  "relationship_checks": {
+    "orders_with_unknown_store": 0,
+    "order_city_differs_from_store_city": 0,
+    "orders_with_unknown_rider": 0,
+    "rider_city_differs_from_order_city": 0,
+    "orders_with_unknown_customer": 0,
+    "customer_city_differs_from_order_city": 0
+  },
+  "n_raw_rows": 340249,
+  "n_utc_raw_rows": 102224,
+  "raw_status_counts": {
+    "DELIVERED": 321328,
+    "REFUNDED": 10128,
+    "CANCELLED": 8793
+  },
+  "n_duplicate_rows_removed": 3702,
+  "n_duplicate_rows_removed_that_were_test_rows": 17,
+  "n_test_rows_raw": 917,
+  "refund_rows_after_dedupe": 10005,
+  "unlinked_refunds": 0
+}
