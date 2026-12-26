@@ -8,3 +8,5 @@ __pycache__/
 .DS_Store
 # Raw data is kept in the repo for reproducibility; remove the next line if the repo must stay small.
 # data/raw/*.csv
+
+.vscode/
